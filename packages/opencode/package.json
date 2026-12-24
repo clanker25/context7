@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@opencode-ai/plugin": "^1.18.33",
-    "@opencode/plugin": "^2.0.16",
+    "@opencode/plugin": "^2.6.2",
     "@types/node": "catalog:",
     "tsup": "catalog:",
     "typescript": "catalog:"
